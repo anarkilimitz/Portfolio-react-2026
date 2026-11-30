@@ -46,11 +46,11 @@ export function Movies() {
 			<Container>
 				<div className={styles.moviesHeader}>
 					<div className={styles.moviesHeading}>
-						<h2 className={styles.moviesTitle}>Интерактивная панель</h2>
+						<h2 className={styles.moviesTitle}>Interactive panel</h2>
 
 						<p className={styles.moviesSubtitle}>
 							<GripVertical size={20} />
-							<span>Перетащи, чтобы изменить место в списке</span>
+							<span>Drag to change position in the list</span>
 							<ArrowUpDown size={20} />
 						</p>
 					</div>
@@ -61,7 +61,7 @@ export function Movies() {
 						onClick={resetOrder}
 					>
 						<RotateCcw size={16} />
-						<span>Сбросить порядок</span>
+						<span>Reset order</span>
 					</Button>
 				</div>
 

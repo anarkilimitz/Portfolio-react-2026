@@ -20,6 +20,7 @@ import ScrollToTopButton from '../shared/ui/buttons/upScroll/ScrollToTopButton';
 
 import Policy from '../pages/policy/policy';
 const Page404 = lazy(() => import('../pages/404/Page404'));
+const Earbuds3D = lazy(() => import('../widgets/earbuds3d/Earbuds3D'));
 
 // хук контроллер для плавной прокрутки к блокам и сама плавная прокрутка инициализирована там!!!
 import { useAppController } from './hooks/useAppController';
@@ -98,6 +99,12 @@ function App() {
 
 							<div>
 								<OrqentivaSlider lenisRef={lenisRef} />
+							</div>
+
+							<div>
+								<Suspense fallback={null}>
+									<Earbuds3D />
+								</Suspense>
 							</div>
 						</>
 					}
