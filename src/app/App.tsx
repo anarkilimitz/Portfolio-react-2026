@@ -1,4 +1,4 @@
-import { lazy, Suspense, RefObject } from 'react';
+import { lazy, Suspense, RefObject, useEffect, useRef, useState } from 'react';
 import { Routes, Route, Outlet } from 'react-router-dom';
 
 import type Lenis from 'lenis';
@@ -15,12 +15,44 @@ import ProjectsSlider from '../widgets/projectSlider/projectSlider';
 import NexusCmsSlider from '../widgets/nexusCmsSlider/NexusCmsSlider';
 import OrqentivaSlider from '../widgets/orqentivaSlider/OrqentivaSlider';
 import Movies from '../widgets/movies/movies';
+import Earbuds3D from '../widgets/earbuds3d/Earbuds3D';
 
 import ScrollToTopButton from '../shared/ui/buttons/upScroll/ScrollToTopButton';
 
 import Policy from '../pages/policy/policy';
 const Page404 = lazy(() => import('../pages/404/Page404'));
-const Earbuds3D = lazy(() => import('../widgets/earbuds3d/Earbuds3D'));
+
+// LazyEarbuds3D
+function LazyEarbuds3D() {
+	const sectionRef = useRef<HTMLDivElement>(null);
+	const [shouldLoad, setShouldLoad] = useState(false);
+
+	useEffect(() => {
+		const element = sectionRef.current;
+
+		if (!element) return;
+
+		const observer = new IntersectionObserver(
+			([entry]) => {
+				if (entry.isIntersecting) {
+					setShouldLoad(true);
+					observer.disconnect();
+				}
+			},
+			{ rootMargin: '600px 0px' }
+		);
+
+		observer.observe(element);
+
+		return () => observer.disconnect();
+	}, []);
+
+	return (
+		<div ref={sectionRef}>
+			<Earbuds3D shouldLoad={shouldLoad} />
+		</div>
+	);
+}
 
 // хук контроллер для плавной прокрутки к блокам и сама плавная прокрутка инициализирована там!!!
 import { useAppController } from './hooks/useAppController';
@@ -101,11 +133,7 @@ function App() {
 								<OrqentivaSlider lenisRef={lenisRef} />
 							</div>
 
-							<div>
-								<Suspense fallback={null}>
-									<Earbuds3D />
-								</Suspense>
-							</div>
+							<LazyEarbuds3D />
 						</>
 					}
 				/>

@@ -1,7 +1,9 @@
 import { Suspense, useEffect, useMemo, useRef } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Center, useGLTF } from '@react-three/drei';
+import { Center, Html, useGLTF } from '@react-three/drei';
 import { MathUtils, Group, Mesh, MeshStandardMaterial } from 'three';
+
+import { DNA } from 'react-loader-spinner';
 
 interface EarbudsModelProps {
 	rotation: number;
@@ -25,7 +27,11 @@ function EarbudsModel({
 	const model = useMemo(() => scene.clone(true), [scene]);
 	const modelRef = useRef<Group>(null);
 
-	const { gl } = useThree();
+	const { gl, invalidate } = useThree();
+
+	useEffect(() => {
+		invalidate();
+	}, [rotation, tilt, zoom, assembly, invalidate]);
 
 	const dragRef = useRef({
 		active: false,
@@ -45,7 +51,7 @@ function EarbudsModel({
 				y: event.clientY,
 			};
 
-            canvas.setPointerCapture(event.pointerId);
+			canvas.setPointerCapture(event.pointerId);
 		};
 
 		const handlePointerMove = (event: PointerEvent) => {
@@ -68,15 +74,15 @@ function EarbudsModel({
 		canvas.addEventListener('pointerdown', handlePointerDown);
 		canvas.addEventListener('pointermove', handlePointerMove);
 		canvas.addEventListener('pointerup', handlePointerUp);
-        canvas.addEventListener('pointercancel', handlePointerUp);
-        canvas.addEventListener('lostpointercapture', handlePointerUp);
+		canvas.addEventListener('pointercancel', handlePointerUp);
+		canvas.addEventListener('lostpointercapture', handlePointerUp);
 
 		return () => {
 			canvas.removeEventListener('pointerdown', handlePointerDown);
 			canvas.removeEventListener('pointermove', handlePointerMove);
 			canvas.removeEventListener('pointerup', handlePointerUp);
-            canvas.removeEventListener('pointercancel', handlePointerUp);
-            canvas.removeEventListener('lostpointercapture', handlePointerUp);
+			canvas.removeEventListener('pointercancel', handlePointerUp);
+			canvas.removeEventListener('lostpointercapture', handlePointerUp);
 		};
 	}, [gl, onRotationChange, onTiltChange]);
 
@@ -199,6 +205,7 @@ function EarbudsScene({
 			}}
 			dpr={[1, 1.5]}
 			gl={{ antialias: true, alpha: true }}
+			frameloop="demand"
 		>
 			<ambientLight intensity={1.4} />
 
@@ -206,7 +213,18 @@ function EarbudsScene({
 
 			<directionalLight position={[-4, 2, -3]} intensity={1} />
 
-			<Suspense fallback={null}>
+			<Suspense
+				fallback={
+					<Html center>
+						<DNA
+							height="300"
+							width="300"
+							ariaLabel="three-dots-loading"
+							visible={true}
+						/>
+					</Html>
+				}
+			>
 				<EarbudsModel
 					rotation={rotation}
 					tilt={tilt}
