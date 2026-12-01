@@ -1,10 +1,16 @@
-import { useCallback, useState } from 'react';
+import { useCallback, useState, lazy, Suspense } from 'react';
 import { Container } from 'react-bootstrap';
+import { DNA } from 'react-loader-spinner';
 
-import EarbudsScene from './components/EarbudsScene';
 import styles from './earbuds3d.module.scss';
 
-function Earbuds3D() {
+const EarbudsScene = lazy(() => import('./components/EarbudsScene'));
+
+interface Earbuds3DProps {
+	shouldLoad: boolean;
+}
+
+function Earbuds3D({ shouldLoad }: Earbuds3DProps) {
 	const [rotation, setRotation] = useState(320);
 	const [zoom, setZoom] = useState(0.7);
 	const [assembly, setAssembly] = useState(0);
@@ -36,14 +42,29 @@ function Earbuds3D() {
 
 				<div className={styles.sceneWrapper}>
 					<div className={styles.scene}>
-						<EarbudsScene
-							rotation={rotation}
-							zoom={zoom}
-							tilt={tilt}
-							assembly={assembly}
-							onRotationChange={handleRotationChange}
-							onTiltChange={handleTiltChange}
-						/>
+						{shouldLoad && (
+							<Suspense
+								fallback={
+									<div className={styles.loader}>
+										<DNA
+											height="300"
+											width="300"
+											ariaLabel="three-dots-loading"
+											visible={true}
+										/>
+									</div>
+								}
+							>
+								<EarbudsScene
+									rotation={rotation}
+									zoom={zoom}
+									tilt={tilt}
+									assembly={assembly}
+									onRotationChange={handleRotationChange}
+									onTiltChange={handleTiltChange}
+								/>
+							</Suspense>
+						)}
 					</div>
 				</div>
 
