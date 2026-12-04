@@ -1,0 +1,213 @@
+@use '../../app/styles/variables.scss' as *;
+
+.flightRadar {
+    width: 100%;
+    padding: 100px 0 120px;
+    overflow: hidden;
+    color: #212529;
+}
+
+.header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 35px;
+}
+
+.heading {
+    min-width: 0;
+}
+
+.eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: $main-color;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.title {
+    margin: 0;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.description {
+    margin: 12px 0 0;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+// THEME BUTTON
+
+.themeButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 190px;
+    min-width: 190px;
+    height: 42px;
+    padding: 0 12px;
+
+    border-radius: 8px;
+    border-color: #000;
+
+    color: #000;
+    white-space: nowrap;
+
+    transition:
+        color 0.25s ease,
+        border-color 0.25s ease,
+        background-color 0.25s ease;
+
+    &:hover {
+        color: $main-color;
+        border-color: $main-color;
+        background-color: #fff;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $main-color;
+        outline-offset: 3px;
+    }
+}
+
+// CYBERPUNK THEME
+
+.cyberpunk {
+    --map-gradient-start: #e8caff;
+    --map-gradient-end: #9d4aec;
+
+    --map-stroke: rgb(0, 255, 8);
+    --map-glow: rgba(157, 74, 236, 0.65);
+
+    --map-shadow:
+        0 0 8px rgba(157, 74, 236, 0.8),
+        0 0 20px rgba(157, 74, 236, 0.55),
+        0 0 45px rgba(157, 74, 236, 0.35),
+        0 0 80px rgba(0, 255, 8, 0.12);
+
+    --map-stroke-width: 1.8;
+}
+
+.white {
+    --map-gradient-start: #ffffff;
+    --map-gradient-end: #f0e5fa;
+
+    --map-stroke: #9d4aec;
+    --map-glow: transparent;
+
+    --map-shadow: none;
+
+    --map-stroke-width: 1.2;
+}
+
+// MAP
+
+.mapContainer {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 clamp(12px, 3vw, 48px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    background: transparent;
+
+    transition: filter 0.3s ease;
+}
+
+.map {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+
+    overflow: hidden;
+}
+
+// ГЕОМЕТРИЯ РОССИИ
+
+.land {
+    fill: url('#russia-map-gradient');
+
+    stroke: var(--map-stroke);
+    stroke-width: var(--map-stroke-width);
+    stroke-linejoin: round;
+    stroke-linecap: round;
+
+    filter: drop-shadow(0 0 5px var(--map-glow)) drop-shadow(0 0 15px var(--map-glow)) drop-shadow(0 0 30px var(--map-glow));
+
+    transition:
+        fill 0.3s ease,
+        stroke 0.3s ease,
+        filter 0.3s ease;
+}
+
+// CYBERPUNK EFFECTS
+.cyberpunk {
+    .mapContainer {
+        perspective: 1200px;
+    }
+
+    .map {
+        transform: perspective(1200px) rotateX(5deg);
+        transform-origin: center center;
+
+        filter:
+            drop-shadow(0 12px 10px rgba(0, 0, 0, 0.08)) drop-shadow(0 25px 25px rgba(157, 74, 236, 0.12));
+
+        transition: transform 0.4s ease;
+    }
+
+    .mapContainer:hover .map {
+        transform: perspective(1200px) rotateX(0deg);
+    }
+}
+
+// RESPONSIVE
+
+@media (max-width: 767.98px) {
+    .flightRadar {
+        padding: 70px 0 90px;
+    }
+
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 28px;
+    }
+
+    .mapContainer {
+        padding: 0 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .flightRadar {
+        padding: 55px 0 70px;
+    }
+
+    .title {
+        font-size: 1.7rem;
+    }
+
+    .mapContainer {
+        padding: 0 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .themeButton {
+        transition: none;
+    }
+}

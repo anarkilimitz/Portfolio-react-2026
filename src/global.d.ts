@@ -1,3 +1,5 @@
+/// <reference types="vite/client" />
+
 declare module '*.module.scss' {
 	const classes: { [key: string]: string };
 	export default classes;
@@ -53,22 +55,19 @@ declare module '*.css' {
 
 // Bootstrap Carousel
 declare module 'bootstrap' {
-    interface CarouselOptions {
-        interval?: number | boolean;
-        keyboard?: boolean;
-        pause?: boolean | string;
-        ride?: boolean | string;
-        touch?: boolean;
-        wrap?: boolean;
-    }
+	interface CarouselOptions {
+		interval?: number | boolean;
+		keyboard?: boolean;
+		pause?: boolean | string;
+		ride?: boolean | string;
+		touch?: boolean;
+		wrap?: boolean;
+	}
 
-    export class Carousel {
-        constructor(
-            element: Element | string,
-            options?: CarouselOptions
-        );
+	export class Carousel {
+		constructor(element: Element | string, options?: CarouselOptions);
 
-        to(index: number): void;
-        dispose(): void;
-    }
+		to(index: number): void;
+		dispose(): void;
+	}
 }
