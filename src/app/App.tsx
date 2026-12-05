@@ -16,6 +16,7 @@ import NexusCmsSlider from '../widgets/nexusCmsSlider/NexusCmsSlider';
 import OrqentivaSlider from '../widgets/orqentivaSlider/OrqentivaSlider';
 import Movies from '../widgets/movies/movies';
 import Earbuds3D from '../widgets/earbuds3d/Earbuds3D';
+import FlightRadar from '../widgets/flightRadar/FlightRadar';
 
 import ScrollToTopButton from '../shared/ui/buttons/upScroll/ScrollToTopButton';
 
@@ -134,6 +135,7 @@ function App() {
 							</div>
 
 							<LazyEarbuds3D />
+							<FlightRadar />
 						</>
 					}
 				/>

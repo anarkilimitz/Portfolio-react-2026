@@ -7,7 +7,7 @@ export default defineConfig({
 		react(),
 		visualizer({
 			filename: './dist/stats.html',
-			open: true,
+			open: !process.env.CI,
 			gzipSize: true,
 			brotliSize: true,
 		}),
@@ -21,6 +21,7 @@ export default defineConfig({
 			'/weather.php': 'http://127.0.0.1:8000',
 			'/cities.php': 'http://127.0.0.1:8000',
 			'/mailer': 'http://127.0.0.1:8000',
+			'/backend/api/flight-radar.php': 'http://127.0.0.1:8000',
 		},
 	},
 
