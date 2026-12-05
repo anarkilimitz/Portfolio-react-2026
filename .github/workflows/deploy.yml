@@ -37,6 +37,7 @@ jobs:
           local-dir: dist/
           server-dir: ./
           dry-run: true
+          log-level: verbose
           dangerous-clean-slate: false
           exclude: |
             **/.git*
