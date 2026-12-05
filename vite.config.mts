@@ -7,7 +7,7 @@ export default defineConfig({
 		react(),
 		visualizer({
 			filename: './dist/stats.html',
-			open: true,
+			open: !process.env.CI,
 			gzipSize: true,
 			brotliSize: true,
 		}),
