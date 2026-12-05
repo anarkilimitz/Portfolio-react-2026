@@ -1,0 +1,1256 @@
+{
+  "source": "OurAirports",
+  "retrievedAt": "2026-12-04T16:42:42.679Z",
+  "airports": [
+    {
+      "id": "UEEE",
+      "name": "Platon Oyunsky Yakutsk International Airport",
+      "city": "Yakutsk",
+      "iata": "YKS",
+      "icao": "UEEE",
+      "latitude": 62.0933,
+      "longitude": 129.770996,
+      "type": "large_airport"
+    },
+    {
+      "id": "UELL",
+      "name": "Chulman Airport",
+      "city": "Neryungri",
+      "iata": "NER",
+      "icao": "UELL",
+      "latitude": 56.913898468018,
+      "longitude": 124.91400146484,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UEMA",
+      "name": "Moma Airport",
+      "city": "Khonuu",
+      "iata": "MQJ",
+      "icao": "UEMA",
+      "latitude": 66.450861,
+      "longitude": 143.261551,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UEMO",
+      "name": "Olyokminsk Airport",
+      "city": "Olyokminsk",
+      "iata": "OLZ",
+      "icao": "UEMO",
+      "latitude": 60.401833,
+      "longitude": 120.476094,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UEMT",
+      "name": "Ust-Nera Airport",
+      "city": "Ust-Nera",
+      "iata": "USR",
+      "icao": "UEMT",
+      "latitude": 64.550003,
+      "longitude": 143.115005,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UENW",
+      "name": "Vilyuisk Airport",
+      "city": "Vilyuisk",
+      "iata": "VYI",
+      "icao": "UENW",
+      "latitude": 63.756668,
+      "longitude": 121.693336,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UERL",
+      "name": "Lensk Airport",
+      "city": "Lensk",
+      "iata": "ULK",
+      "icao": "UERL",
+      "latitude": 60.723594,
+      "longitude": 114.825319,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UERP",
+      "name": "Polyarny Airport",
+      "city": "Yakutia",
+      "iata": "PYJ",
+      "icao": "UERP",
+      "latitude": 66.400398,
+      "longitude": 112.029999,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UERR",
+      "name": "Mirny Airport",
+      "city": "Mirny",
+      "iata": "MJZ",
+      "icao": "UERR",
+      "latitude": 62.534698486328125,
+      "longitude": 114.03900146484375,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UERS",
+      "name": "Saskylakh Airport",
+      "city": "Saskylakh",
+      "iata": "SYS",
+      "icao": "UERS",
+      "latitude": 71.927902,
+      "longitude": 114.080002,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UESK",
+      "name": "Srednekolymsk Airport",
+      "city": "Srednekolymsk",
+      "iata": "SEK",
+      "icao": null,
+      "latitude": 67.4805,
+      "longitude": 153.7364,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UESO",
+      "name": "Chokurdakh Airport",
+      "city": "Chokurdah",
+      "iata": "CKH",
+      "icao": "UESO",
+      "latitude": 70.6231,
+      "longitude": 147.901993,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UESS",
+      "name": "Cherskiy Airport",
+      "city": "Cherskiy",
+      "iata": "CYX",
+      "icao": "UESS",
+      "latitude": 68.740601,
+      "longitude": 161.337997,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UEST",
+      "name": "Tiksi Airport",
+      "city": "Tiksi",
+      "iata": "IKS",
+      "icao": "UEST",
+      "latitude": 71.697701,
+      "longitude": 128.903,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UESU",
+      "name": "Zyryanka Airport",
+      "city": "Zyryanka",
+      "iata": "ZKP",
+      "icao": "UESU",
+      "latitude": 65.7485,
+      "longitude": 150.8889,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UEVV",
+      "name": "Zhigansk Airport",
+      "city": "Zhigansk",
+      "iata": "ZIX",
+      "icao": "UEVV",
+      "latitude": 66.7965011597,
+      "longitude": 123.361000061,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHBB",
+      "name": "Ignatyevo Airport",
+      "city": "Blagoveschensk",
+      "iata": "BQS",
+      "icao": "UHBB",
+      "latitude": 50.426723,
+      "longitude": 127.415502,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHHH",
+      "name": "Khabarovsk Novy Airport",
+      "city": "Khabarovsk",
+      "iata": "KHV",
+      "icao": "UHHH",
+      "latitude": 48.528338,
+      "longitude": 135.188588,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHKK",
+      "name": "Komsomolsk-on-Amur Airport",
+      "city": "Komsomolsk-on-Amur",
+      "iata": "KXK",
+      "icao": "UHKK",
+      "latitude": 50.409,
+      "longitude": 136.934006,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHMA",
+      "name": "Ugolny Yuri Ryktheu Airport",
+      "city": "Anadyr",
+      "iata": "DYR",
+      "icao": "UHMA",
+      "latitude": 64.734902,
+      "longitude": 177.740997,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHMF",
+      "name": "Omsukchan Airport",
+      "city": "Omsukchan",
+      "iata": null,
+      "icao": "UHMF",
+      "latitude": 62.457001,
+      "longitude": 155.744995,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHMK",
+      "name": "Keperveem Airport",
+      "city": "Keperveem",
+      "iata": "KPW",
+      "icao": "UHMK",
+      "latitude": 67.845001,
+      "longitude": 166.139999,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHMM",
+      "name": "Sokol Airport",
+      "city": "Magadan",
+      "iata": "GDX",
+      "icao": "UHMM",
+      "latitude": 59.9109992980957,
+      "longitude": 150.72000122070312,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHMP",
+      "name": "Pevek Airport",
+      "city": "Apapelgino",
+      "iata": "PWE",
+      "icao": "UHMP",
+      "latitude": 69.783302,
+      "longitude": 170.597,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHNN",
+      "name": "Nikolayevsk-na-Amure Airport",
+      "city": "Nikolayevsk-na-Amure Airport",
+      "iata": "NLI",
+      "icao": "UHNN",
+      "latitude": 53.154999,
+      "longitude": 140.649994,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHOO",
+      "name": "Okhotsk Airport",
+      "city": "Okhotsk",
+      "iata": "OHO",
+      "icao": "UHOO",
+      "latitude": 59.410065,
+      "longitude": 143.056503,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UHPP",
+      "name": "Yelizovo Airport",
+      "city": "Petropavlovsk-Kamchatsky",
+      "iata": "PKC",
+      "icao": "UHPP",
+      "latitude": 53.168716,
+      "longitude": 158.451068,
+      "type": "large_airport"
+    },
+    {
+      "id": "UHSS",
+      "name": "Yuzhno-Sakhalinsk International Airport",
+      "city": "Yuzhno-Sakhalinsk",
+      "iata": "UUS",
+      "icao": "UHSS",
+      "latitude": 46.885461,
+      "longitude": 142.717466,
+      "type": "large_airport"
+    },
+    {
+      "id": "UHWW",
+      "name": "Vladivostok International Airport",
+      "city": "Artyom",
+      "iata": "VVO",
+      "icao": "UHWW",
+      "latitude": 43.396256,
+      "longitude": 132.148155,
+      "type": "large_airport"
+    },
+    {
+      "id": "UIAA",
+      "name": "Chita-Kadala International Airport",
+      "city": "Chita",
+      "iata": "HTA",
+      "icao": "UIAA",
+      "latitude": 52.024841,
+      "longitude": 113.305839,
+      "type": "large_airport"
+    },
+    {
+      "id": "UIBB",
+      "name": "Bratsk Airport",
+      "city": "Bratsk",
+      "iata": "BTK",
+      "icao": "UIBB",
+      "latitude": 56.3696,
+      "longitude": 101.701822,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UIII",
+      "name": "Irkutsk International Airport",
+      "city": "Irkutsk",
+      "iata": "IKT",
+      "icao": "UIII",
+      "latitude": 52.266707,
+      "longitude": 104.395563,
+      "type": "large_airport"
+    },
+    {
+      "id": "UITT",
+      "name": "Ust-Kut Airport",
+      "city": "Ust-Kut",
+      "iata": "UKX",
+      "icao": "UITT",
+      "latitude": 56.856701,
+      "longitude": 105.730003,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UIUU",
+      "name": "Baikal International Airport",
+      "city": "Ulan Ude",
+      "iata": "UUD",
+      "icao": "UIUU",
+      "latitude": 51.808614,
+      "longitude": 107.439652,
+      "type": "large_airport"
+    },
+    {
+      "id": "ULAA",
+      "name": "Talagi Airport",
+      "city": "Archangelsk",
+      "iata": "ARH",
+      "icao": "ULAA",
+      "latitude": 64.60030364990234,
+      "longitude": 40.71670150756836,
+      "type": "medium_airport"
+    },
+    {
+      "id": "ULAM",
+      "name": "Naryan Mar Airport",
+      "city": "Naryan Mar",
+      "iata": "NNM",
+      "icao": "ULAM",
+      "latitude": 67.639999,
+      "longitude": 53.121899,
+      "type": "medium_airport"
+    },
+    {
+      "id": "ULDD",
+      "name": "Amderma Airport",
+      "city": "Amderma",
+      "iata": "AMV",
+      "icao": "ULDD",
+      "latitude": 69.763712,
+      "longitude": 61.556711,
+      "type": "medium_airport"
+    },
+    {
+      "id": "ULKK",
+      "name": "Kotlas Airport",
+      "city": "Kotlas",
+      "iata": "KSZ",
+      "icao": "ULKK",
+      "latitude": 61.235801696777344,
+      "longitude": 46.6974983215332,
+      "type": "medium_airport"
+    },
+    {
+      "id": "ULLI",
+      "name": "Pulkovo Airport",
+      "city": "St. Petersburg",
+      "iata": "LED",
+      "icao": "ULLI",
+      "latitude": 59.800301,
+      "longitude": 30.262501,
+      "type": "large_airport"
+    },
+    {
+      "id": "ULMM",
+      "name": "Emperor Nicholas II Murmansk Airport",
+      "city": "Murmansk",
+      "iata": "MMK",
+      "icao": "ULMM",
+      "latitude": 68.7817,
+      "longitude": 32.750801,
+      "type": "large_airport"
+    },
+    {
+      "id": "ULOO",
+      "name": "Princess Olga Pskov International Airport",
+      "city": "Pskov",
+      "iata": "PKV",
+      "icao": "ULOO",
+      "latitude": 57.781316,
+      "longitude": 28.39384,
+      "type": "medium_airport"
+    },
+    {
+      "id": "ULPB",
+      "name": "Petrozavodsk Airport",
+      "city": "Petrozavodsk",
+      "iata": "PES",
+      "icao": "ULPB",
+      "latitude": 61.885201,
+      "longitude": 34.154701,
+      "type": "medium_airport"
+    },
+    {
+      "id": "ULWC",
+      "name": "Cherepovets Airport",
+      "city": "Cherepovets",
+      "iata": "CEE",
+      "icao": "ULWC",
+      "latitude": 59.273601532,
+      "longitude": 38.015800476100004,
+      "type": "medium_airport"
+    },
+    {
+      "id": "ULWU",
+      "name": "Velikiy Ustyug Airport",
+      "city": "Velikiy Ustyug",
+      "iata": "VUS",
+      "icao": "ULWU",
+      "latitude": 60.7883,
+      "longitude": 46.259998,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UMKK",
+      "name": "Khrabrovo Airport",
+      "city": "Kaliningrad",
+      "iata": "KGD",
+      "icao": "UMKK",
+      "latitude": 54.89161,
+      "longitude": 20.598559,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNAA",
+      "name": "Abakan International Airport",
+      "city": "Abakan",
+      "iata": "ABA",
+      "icao": "UNAA",
+      "latitude": 53.740002,
+      "longitude": 91.385002,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNBB",
+      "name": "Barnaul Gherman Titov International Airport",
+      "city": "Barnaul",
+      "iata": "BAX",
+      "icao": "UNBB",
+      "latitude": 53.361285,
+      "longitude": 83.539701,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNEE",
+      "name": "Alexei Leonov Kemerovo International Airport",
+      "city": "Kemerovo",
+      "iata": "KEJ",
+      "icao": "UNEE",
+      "latitude": 55.2701,
+      "longitude": 86.107201,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNII",
+      "name": "Yeniseysk Airport",
+      "city": "Yeniseysk",
+      "iata": "EIE",
+      "icao": "UNII",
+      "latitude": 58.474201,
+      "longitude": 92.112503,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UNIS",
+      "name": "Severo-Yeniseysk Airport",
+      "city": "Severo-Yeniseysk",
+      "iata": "VEO",
+      "icao": "UNIS",
+      "latitude": 60.373299,
+      "longitude": 93.011703,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UNIW",
+      "name": "Vanavara Airport",
+      "city": "Vanavara",
+      "iata": "VAQ",
+      "icao": "UNIW",
+      "latitude": 60.356229,
+      "longitude": 102.309641,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UNKL",
+      "name": "Krasnoyarsk International Airport",
+      "city": "Krasnoyarsk",
+      "iata": "KJA",
+      "icao": "UNKL",
+      "latitude": 56.175743,
+      "longitude": 92.485788,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNKM",
+      "name": "Krasnoyarsk Cheremshanka Airport",
+      "city": "Krasnoyarsk",
+      "iata": "KCY",
+      "icao": "UNKM",
+      "latitude": 56.177584,
+      "longitude": 92.545881,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UNKY",
+      "name": "Kyzyl Airport",
+      "city": "Kyzyl",
+      "iata": "KYZ",
+      "icao": "UNKY",
+      "latitude": 51.669399,
+      "longitude": 94.400597,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UNNT",
+      "name": "Novosibirsk Tolmachevo Airport",
+      "city": "Novosibirsk",
+      "iata": "OVB",
+      "icao": "UNNT",
+      "latitude": 55.019756,
+      "longitude": 82.618675,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNOO",
+      "name": "Omsk Central Airport",
+      "city": "Omsk",
+      "iata": "OMS",
+      "icao": "UNOO",
+      "latitude": 54.963124,
+      "longitude": 73.312418,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNTT",
+      "name": "Tomsk Kamov Airport",
+      "city": "Tomsk",
+      "iata": "TOF",
+      "icao": "UNTT",
+      "latitude": 56.380299,
+      "longitude": 85.208298,
+      "type": "large_airport"
+    },
+    {
+      "id": "UNWW",
+      "name": "Spichenkovo Airport",
+      "city": "Novokuznetsk",
+      "iata": "NOZ",
+      "icao": "UNWW",
+      "latitude": 53.811401,
+      "longitude": 86.877197,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UOHH",
+      "name": "Khatanga Airport",
+      "city": "Khatanga",
+      "iata": "HTG",
+      "icao": "UOHH",
+      "latitude": 71.97810363769531,
+      "longitude": 102.49099731445312,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UOII",
+      "name": "Igarka Airport",
+      "city": "Igarka",
+      "iata": "IAA",
+      "icao": "UOII",
+      "latitude": 67.437202,
+      "longitude": 86.621902,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UOOO",
+      "name": "Alykel International Airport",
+      "city": "Norilsk",
+      "iata": "NSK",
+      "icao": "UOOO",
+      "latitude": 69.307951,
+      "longitude": 87.325906,
+      "type": "large_airport"
+    },
+    {
+      "id": "URKG",
+      "name": "Gelendzhik Airport",
+      "city": "Gelendzhik",
+      "iata": "GDZ",
+      "icao": "URKG",
+      "latitude": 44.5820926295,
+      "longitude": 38.0124807358,
+      "type": "medium_airport"
+    },
+    {
+      "id": "URKK",
+      "name": "Krasnodar Pashkovsky International Airport",
+      "city": "Krasnodar",
+      "iata": "KRR",
+      "icao": "URKK",
+      "latitude": 45.034465,
+      "longitude": 39.174215,
+      "type": "large_airport"
+    },
+    {
+      "id": "URMG",
+      "name": "Akhmat Kadyrov Grozny International Airport",
+      "city": "Grozny",
+      "iata": "GRV",
+      "icao": "URMG",
+      "latitude": 43.388106,
+      "longitude": 45.699772,
+      "type": "large_airport"
+    },
+    {
+      "id": "URML",
+      "name": "Makhachkala Uytash International Airport",
+      "city": "Makhachkala",
+      "iata": "MCX",
+      "icao": "URML",
+      "latitude": 42.816799,
+      "longitude": 47.652302,
+      "type": "large_airport"
+    },
+    {
+      "id": "URMM",
+      "name": "Mineralnye Vody Airport",
+      "city": "Mineralnyye Vody",
+      "iata": "MRV",
+      "icao": "URMM",
+      "latitude": 44.225101,
+      "longitude": 43.081902,
+      "type": "large_airport"
+    },
+    {
+      "id": "URMN",
+      "name": "Nalchik Airport",
+      "city": "Nalchik",
+      "iata": "NAL",
+      "icao": "URMN",
+      "latitude": 43.512901,
+      "longitude": 43.6366,
+      "type": "medium_airport"
+    },
+    {
+      "id": "URMO",
+      "name": "Vladikavkaz Beslan International Airport",
+      "city": "Beslan",
+      "iata": "OGZ",
+      "icao": "URMO",
+      "latitude": 43.205101,
+      "longitude": 44.606602,
+      "type": "medium_airport"
+    },
+    {
+      "id": "URMS",
+      "name": "Magas Airport",
+      "city": "Sunzha",
+      "iata": "IGT",
+      "icao": "URMS",
+      "latitude": 43.323268,
+      "longitude": 45.012568,
+      "type": "medium_airport"
+    },
+    {
+      "id": "URMT",
+      "name": "Stavropol Shpakovskoye Airport",
+      "city": "Stavropol",
+      "iata": "STW",
+      "icao": "URMT",
+      "latitude": 45.10919952392578,
+      "longitude": 42.11280059814453,
+      "type": "medium_airport"
+    },
+    {
+      "id": "URSS",
+      "name": "Sochi International Airport",
+      "city": "Sochi",
+      "iata": "AER",
+      "icao": "URSS",
+      "latitude": 43.449902,
+      "longitude": 39.9566,
+      "type": "large_airport"
+    },
+    {
+      "id": "URWA",
+      "name": "Astrakhan Narimanovo Boris M. Kustodiev International Airport",
+      "city": "Astrakhan",
+      "iata": "ASF",
+      "icao": "URWA",
+      "latitude": 46.282843,
+      "longitude": 48.010511,
+      "type": "large_airport"
+    },
+    {
+      "id": "URWI",
+      "name": "Elista Airport",
+      "city": "Elista",
+      "iata": "ESL",
+      "icao": "URWI",
+      "latitude": 46.373901,
+      "longitude": 44.330898,
+      "type": "medium_airport"
+    },
+    {
+      "id": "URWW",
+      "name": "Volgograd International Airport",
+      "city": "Volgograd",
+      "iata": "VOG",
+      "icao": "URWW",
+      "latitude": 48.78134,
+      "longitude": 44.339194,
+      "type": "large_airport"
+    },
+    {
+      "id": "USCC",
+      "name": "Kurchatov Chelyabinsk International Airport",
+      "city": "Chelyabinsk",
+      "iata": "CEK",
+      "icao": "USCC",
+      "latitude": 55.303141,
+      "longitude": 61.504927,
+      "type": "large_airport"
+    },
+    {
+      "id": "USCM",
+      "name": "Magnitogorsk International Airport",
+      "city": "Magnitogorsk",
+      "iata": "MQF",
+      "icao": "USCM",
+      "latitude": 53.391991,
+      "longitude": 58.755235,
+      "type": "large_airport"
+    },
+    {
+      "id": "USDA",
+      "name": "Sabetta International Airport",
+      "city": "Sabetta",
+      "iata": "SBT",
+      "icao": "USDA",
+      "latitude": 71.219167,
+      "longitude": 72.052222,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USDB",
+      "name": "Bovanenkovo Airport",
+      "city": "Bovanenkovo",
+      "iata": "BVJ",
+      "icao": "USDB",
+      "latitude": 70.315278,
+      "longitude": 68.333611,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USDD",
+      "name": "Salekhard Airport",
+      "city": "Salekhard",
+      "iata": "SLY",
+      "icao": "USDD",
+      "latitude": 66.5907974243164,
+      "longitude": 66.61100006103516,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USHH",
+      "name": "Khanty Mansiysk Airport",
+      "city": "Khanty-Mansiysk",
+      "iata": "HMA",
+      "icao": "USHH",
+      "latitude": 61.0285,
+      "longitude": 69.086098,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USHN",
+      "name": "Nyagan Airport",
+      "city": "Nyagan",
+      "iata": "NYA",
+      "icao": "USHN",
+      "latitude": 62.110001,
+      "longitude": 65.614998,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USHQ",
+      "name": "Beloyarskiy Airport",
+      "city": null,
+      "iata": "EYK",
+      "icao": "USHQ",
+      "latitude": 63.686901,
+      "longitude": 66.698601,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USHS",
+      "name": "Sovetskiy Airport",
+      "city": "Sovetskiy",
+      "iata": "OVS",
+      "icao": "USHS",
+      "latitude": 61.326622009277344,
+      "longitude": 63.60191345214844,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USHU",
+      "name": "Uray Airport",
+      "city": "Uray",
+      "iata": "URJ",
+      "icao": "USHU",
+      "latitude": 60.103298,
+      "longitude": 64.826698,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USII",
+      "name": "Izhevsk Airport",
+      "city": "Izhevsk",
+      "iata": "IJK",
+      "icao": "USII",
+      "latitude": 56.834524,
+      "longitude": 53.462172,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USKK",
+      "name": "Pobedilovo Airport",
+      "city": "Kirov",
+      "iata": "KVX",
+      "icao": "USKK",
+      "latitude": 58.503883,
+      "longitude": 49.347831,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USMM",
+      "name": "Nadym Airport",
+      "city": "Nadym",
+      "iata": "NYM",
+      "icao": "USMM",
+      "latitude": 65.48090362548828,
+      "longitude": 72.69889831542969,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USMU",
+      "name": "Novy Urengoy Airport",
+      "city": "Novy Urengoy",
+      "iata": "NUX",
+      "icao": "USMU",
+      "latitude": 66.06939697265625,
+      "longitude": 76.52030181884766,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USNN",
+      "name": "Nizhnevartovsk Airport",
+      "city": "Nizhnevartovsk",
+      "iata": "NJC",
+      "icao": "USNN",
+      "latitude": 60.949299,
+      "longitude": 76.483597,
+      "type": "large_airport"
+    },
+    {
+      "id": "USPP",
+      "name": "Perm International Airport",
+      "city": "Perm",
+      "iata": "PEE",
+      "icao": "USPP",
+      "latitude": 57.914501,
+      "longitude": 56.021198,
+      "type": "large_airport"
+    },
+    {
+      "id": "USRK",
+      "name": "Kogalym International Airport",
+      "city": "Kogalym",
+      "iata": "KGP",
+      "icao": "USRK",
+      "latitude": 62.190399169921875,
+      "longitude": 74.53379821777344,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USRO",
+      "name": "Noyabrsk Airport",
+      "city": "Noyabrsk",
+      "iata": "NOJ",
+      "icao": "USRO",
+      "latitude": 63.18330001831055,
+      "longitude": 75.2699966430664,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USRR",
+      "name": "Surgut International Airport",
+      "city": "Surgut",
+      "iata": "SGC",
+      "icao": "USRR",
+      "latitude": 61.340501,
+      "longitude": 73.405782,
+      "type": "large_airport"
+    },
+    {
+      "id": "USSS",
+      "name": "Koltsovo Airport",
+      "city": "Yekaterinburg",
+      "iata": "SVX",
+      "icao": "USSS",
+      "latitude": 56.743099212646,
+      "longitude": 60.802700042725,
+      "type": "large_airport"
+    },
+    {
+      "id": "USTJ",
+      "name": "Tobolsk Remezov Airport",
+      "city": "Tobolsk",
+      "iata": "RMZ",
+      "icao": "USTJ",
+      "latitude": 58.059712,
+      "longitude": 68.347997,
+      "type": "medium_airport"
+    },
+    {
+      "id": "USTR",
+      "name": "Roshchino International Airport",
+      "city": "Tyumen",
+      "iata": "TJM",
+      "icao": "USTR",
+      "latitude": 57.178984,
+      "longitude": 65.327696,
+      "type": "large_airport"
+    },
+    {
+      "id": "USUU",
+      "name": "Kurgan Airport",
+      "city": "Kurgan",
+      "iata": "KRO",
+      "icao": "USUU",
+      "latitude": 55.4753,
+      "longitude": 65.415604,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUBA",
+      "name": "Kostroma Sokerkino Airport",
+      "city": "Kostroma",
+      "iata": "KMW",
+      "icao": "UUBA",
+      "latitude": 57.796902,
+      "longitude": 41.019402,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUBI",
+      "name": "Ivanovo South Airport",
+      "city": "Ivanovo",
+      "iata": "IWA",
+      "icao": "UUBI",
+      "latitude": 56.93939971923828,
+      "longitude": 40.940799713134766,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUBW",
+      "name": "Zhukovsky International Airport",
+      "city": "Moscow",
+      "iata": "ZIA",
+      "icao": "UUBW",
+      "latitude": 55.553299,
+      "longitude": 38.150002,
+      "type": "large_airport"
+    },
+    {
+      "id": "UUDD",
+      "name": "Domodedovo International Airport",
+      "city": "Moscow",
+      "iata": "DME",
+      "icao": "UUDD",
+      "latitude": 55.408798,
+      "longitude": 37.9063,
+      "type": "large_airport"
+    },
+    {
+      "id": "UUDL",
+      "name": "Golden Ring Yaroslavl International Airport",
+      "city": "Tunoshna",
+      "iata": "IAR",
+      "icao": "UUDL",
+      "latitude": 57.560699,
+      "longitude": 40.157398,
+      "type": "large_airport"
+    },
+    {
+      "id": "UUEE",
+      "name": "Sheremetyevo International Airport",
+      "city": "Moscow",
+      "iata": "SVO",
+      "icao": "UUEE",
+      "latitude": 55.977486,
+      "longitude": 37.386677,
+      "type": "large_airport"
+    },
+    {
+      "id": "UUOO",
+      "name": "Voronezh International Airport",
+      "city": "Voronezh",
+      "iata": "VOZ",
+      "icao": "UUOO",
+      "latitude": 51.814324,
+      "longitude": 39.230948,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUWW",
+      "name": "Vnukovo International Airport",
+      "city": "Moscow",
+      "iata": "VKO",
+      "icao": "UUWW",
+      "latitude": 55.591499,
+      "longitude": 37.261501,
+      "type": "large_airport"
+    },
+    {
+      "id": "UUYH",
+      "name": "Ukhta Airport",
+      "city": "Ukhta",
+      "iata": "UCT",
+      "icao": "UUYH",
+      "latitude": 63.566898,
+      "longitude": 53.804699,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUYP",
+      "name": "Pechora Airport",
+      "city": "Pechora",
+      "iata": "PEX",
+      "icao": "UUYP",
+      "latitude": 65.121101,
+      "longitude": 57.130798,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUYS",
+      "name": "Usinsk Airport",
+      "city": "Usinsk",
+      "iata": "USK",
+      "icao": "UUYS",
+      "latitude": 66.0047,
+      "longitude": 57.367199,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUYW",
+      "name": "Vorkuta Airport",
+      "city": "Vorkuta",
+      "iata": "VKT",
+      "icao": "UUYW",
+      "latitude": 67.488602,
+      "longitude": 63.993099,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UUYY",
+      "name": "Syktyvkar Airport",
+      "city": "Syktyvkar",
+      "iata": "SCW",
+      "icao": "UUYY",
+      "latitude": 61.64699935913086,
+      "longitude": 50.84510040283203,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWGG",
+      "name": "Nizhny Novgorod / Strigino International Airport",
+      "city": "Nizhny Novgorod",
+      "iata": "GOJ",
+      "icao": "UWGG",
+      "latitude": 56.227351,
+      "longitude": 43.785152,
+      "type": "large_airport"
+    },
+    {
+      "id": "UWKB",
+      "name": "Bugulma Airport",
+      "city": "Bugulma",
+      "iata": "UUA",
+      "icao": "UWKB",
+      "latitude": 54.641184,
+      "longitude": 52.800229,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWKD",
+      "name": "Kazan International Airport",
+      "city": "Kazan",
+      "iata": "KZN",
+      "icao": "UWKD",
+      "latitude": 55.606201,
+      "longitude": 49.278702,
+      "type": "large_airport"
+    },
+    {
+      "id": "UWKE",
+      "name": "Begishevo Airport",
+      "city": "Nizhnekamsk",
+      "iata": "NBC",
+      "icao": "UWKE",
+      "latitude": 55.564701,
+      "longitude": 52.092499,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWKS",
+      "name": "Cheboksary Airport",
+      "city": "Cheboksary",
+      "iata": "CSY",
+      "icao": "UWKS",
+      "latitude": 56.090302,
+      "longitude": 47.347301,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWLL",
+      "name": "Ulyanovsk Baratayevka Airport",
+      "city": "Ulyanovsk",
+      "iata": "ULV",
+      "icao": "UWLL",
+      "latitude": 54.27016,
+      "longitude": 48.225569,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWLW",
+      "name": "Ulyanovsk Vostochny Airport",
+      "city": "Cherdakly",
+      "iata": "ULY",
+      "icao": "UWLW",
+      "latitude": 54.401001,
+      "longitude": 48.8027,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWOO",
+      "name": "Orenburg Central Airport",
+      "city": "Orenburg",
+      "iata": "REN",
+      "icao": "UWOO",
+      "latitude": 51.792668,
+      "longitude": 55.457229,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWOR",
+      "name": "Orsk Airport",
+      "city": "Orsk",
+      "iata": "OSW",
+      "icao": "UWOR",
+      "latitude": 51.072498,
+      "longitude": 58.5956,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWPP",
+      "name": "Penza Airport",
+      "city": "Penza",
+      "iata": "PEZ",
+      "icao": "UWPP",
+      "latitude": 53.1106,
+      "longitude": 45.021099,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWPS",
+      "name": "Saransk International Airport",
+      "city": "Saransk",
+      "iata": "SKX",
+      "icao": "UWPS",
+      "latitude": 54.12513,
+      "longitude": 45.212257,
+      "type": "large_airport"
+    },
+    {
+      "id": "UWSB",
+      "name": "Balakovo Airport",
+      "city": "Balakovo",
+      "iata": "BWO",
+      "icao": "UWSB",
+      "latitude": 51.858299,
+      "longitude": 47.745602,
+      "type": "medium_airport"
+    },
+    {
+      "id": "UWSG",
+      "name": "Gagarin International Airport",
+      "city": "Saratov",
+      "iata": "GSV",
+      "icao": "UWSG",
+      "latitude": 51.712778,
+      "longitude": 46.171111,
+      "type": "large_airport"
+    },
+    {
+      "id": "UWUU",
+      "name": "Ufa International Airport",
+      "city": "Ufa",
+      "iata": "UFA",
+      "icao": "UWUU",
+      "latitude": 54.557499,
+      "longitude": 55.874401,
+      "type": "large_airport"
+    },
+    {
+      "id": "UWWW",
+      "name": "Kurumoch International Airport",
+      "city": "Samara",
+      "iata": "KUF",
+      "icao": "UWWW",
+      "latitude": 53.504902,
+      "longitude": 50.164299,
+      "type": "large_airport"
+    }
+  ]
+}
